@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decálogo Ético Profesional - QA Lead & DB Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f172a;
+            color: #f1f5f9;
+        }
+        .tech-border {
+            border-left: 4px solid #38bdf8;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.2);
+        }
+        .category-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; color: black; }
+            .glass-card { border: 1px solid #ccc; background: white; break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 min-h-screen flex flex-col items-center">
+
+    <!-- Header -->
+    <header class="max-w-6xl w-full text-center mb-12">
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">
+            DECÁLOGO ÉTICO PROFESIONAL
+        </h1>
+        <p class="text-slate-400 text-lg md:text-xl font-light uppercase tracking-widest">
+            Ingeniería de Calidad & Gestión de Datos
+        </p>
+        <div class="h-1 w-24 bg-sky-500 mx-auto mt-6 rounded-full"></div>
+    </header>
+
+    <!-- Main Grid -->
+    <main class="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- PERSONAL SECTION -->
+        <div class="space-y-6">
+            <h2 class="text-xl font-bold flex items-center gap-2 text-sky-400 mb-2">
+                <i data-lucide="user"></i> ÉTICA PERSONAL
+            </h2>
+            
+            <div class="glass-card p-6 rounded-2xl tech-border">
+                <span class="category-badge text-sky-400">Personal #01</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Integridad Inquebrantable</h3>
+                <p class="text-sm text-slate-400">Actuar con honestidad y rectitud incluso en ausencia de supervisión, garantizando coherencia absoluta entre valores y acciones.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl tech-border border-sky-600">
+                <span class="category-badge text-sky-400">Personal #02</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Autodisciplina & Crecimiento</h3>
+                <p class="text-sm text-slate-400">Compromiso con el aprendizaje continuo y la mejora de habilidades técnicas para ofrecer soluciones de vanguardia.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl tech-border border-sky-800">
+                <span class="category-badge text-sky-400">Personal #03</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Respeto a la Dignidad</h3>
+                <p class="text-sm text-slate-400">Tratar a cada individuo con la misma consideración y respeto que espero recibir, valorando la diversidad humana.</p>
+            </div>
+        </div>
+
+        <!-- SOCIAL SECTION -->
+        <div class="space-y-6">
+            <h2 class="text-xl font-bold flex items-center gap-2 text-indigo-400 mb-2">
+                <i data-lucide="users"></i> ÉTICA SOCIAL
+            </h2>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-indigo-400">
+                <span class="category-badge text-indigo-400">Social #04</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Empatía Activa</h3>
+                <p class="text-sm text-slate-400">Comprender las realidades ajenas para fomentar un entorno de colaboración y apoyo mutuo dentro y fuera del trabajo.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-indigo-600">
+                <span class="category-badge text-indigo-400">Social #05</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Bien Común</h3>
+                <p class="text-sm text-slate-400">Promover el uso ético de la información para generar impactos positivos y medibles en la comunidad.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-indigo-800">
+                <span class="category-badge text-indigo-400">Social #06</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Sostenibilidad & Conciencia</h3>
+                <p class="text-sm text-slate-400">Evaluar el impacto a largo plazo de mis decisiones tecnológicas en el entorno social y ambiental.</p>
+            </div>
+        </div>
+
+        <!-- PROFESSIONAL SECTION -->
+        <div class="space-y-6 lg:col-span-1">
+            <h2 class="text-xl font-bold flex items-center gap-2 text-emerald-400 mb-2">
+                <i data-lucide="shield-check"></i> ÉTICA PROFESIONAL
+            </h2>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-emerald-400">
+                <span class="category-badge text-emerald-400">QA Lead #07</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Verdad Técnica</h3>
+                <p class="text-sm text-slate-400 text-pretty">Reportar fallos y vulnerabilidades con objetividad absoluta, priorizando la calidad del software sobre presiones comerciales.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-emerald-500">
+                <span class="category-badge text-emerald-400">Data Engineer #08</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Seguridad de Datos</h3>
+                <p class="text-sm text-slate-400">Custodiar la privacidad de la información bajo estándares éticos estrictos; los datos son la confianza del usuario.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-emerald-600">
+                <span class="category-badge text-emerald-400">Expertise #09</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Excelencia & Rigor</h3>
+                <p class="text-sm text-slate-400">No conformarse con la funcionalidad básica; buscar la robustez y la integridad en cada estructura de datos.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-emerald-700">
+                <span class="category-badge text-emerald-400">Leadership #10</span>
+                <h3 class="text-lg font-bold mt-2 mb-2">Liderazgo Ético</h3>
+                <p class="text-sm text-slate-400">Guiar al equipo de QA mediante la mentoría y la transparencia, fomentando un entorno de respeto y crecimiento.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer / Action Area -->
+    <footer class="mt-16 w-full max-w-6xl flex flex-col items-center gap-8 no-print">
+        <div class="flex gap-4">
+            <button onclick="window.print()" class="px-6 py-3 bg-sky-600 hover:bg-sky-500 text-white rounded-lg font-semibold flex items-center gap-2 transition-all">
+                <i data-lucide="printer" class="w-5 h-5"></i> Imprimir Decálogo
+            </button>
+        </div>
+        
+        <div class="text-center text-slate-500 text-sm">
+            <p>Diseñado para: <strong>Jose</strong></p>
+            <p class="mt-1 italic">"La calidad es el resultado de un compromiso ético con la excelencia."</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
